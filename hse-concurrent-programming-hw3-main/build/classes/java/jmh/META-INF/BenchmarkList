@@ -1,0 +1,3 @@
+JMH S 44 edu.hse.concurrency.metrics.CounterBenchmark S 77 edu.hse.concurrency.metrics.jmh_generated.CounterBenchmark_atomicLong_jmhTest S 10 atomicLong S 10 Throughput E A 1 1 1 E I 1 5 T 3 2 s E I 1 7 T 3 2 s E I 1 1 E E E E E E U 7 SECONDS E E 
+JMH S 44 edu.hse.concurrency.metrics.CounterBenchmark S 74 edu.hse.concurrency.metrics.jmh_generated.CounterBenchmark_monitor_jmhTest S 7 monitor S 10 Throughput E A 1 1 1 E I 1 5 T 3 2 s E I 1 7 T 3 2 s E I 1 1 E E E E E E U 7 SECONDS E E 
+JMH S 44 edu.hse.concurrency.metrics.CounterBenchmark S 82 edu.hse.concurrency.metrics.jmh_generated.CounterBenchmark_registryCounter_jmhTest S 15 registryCounter S 10 Throughput E A 1 1 1 E I 1 5 T 3 2 s E I 1 7 T 3 2 s E I 1 1 E E E E E E U 7 SECONDS E E 

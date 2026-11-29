@@ -1,0 +1,153 @@
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::load has been called by net.rubygrapefruit.platform.internal.NativeLibraryLoader in an unnamed module (file:/C:/Users/maxal/Downloads/hse-concurrent-programming-hw3-main/hse-concurrent-programming-hw3-main/.gradle/local-toolchain/gradle-home/wrapper/dists/gradle-9.7.1-bin/1w1c7tv4s851m17nbqdsro2tv/gradle-9.7.1/lib/native-platform-0.22-milestone-29.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+> Task :compileJava UP-TO-DATE
+> Task :processResources NO-SOURCE
+> Task :classes UP-TO-DATE
+> Task :compileJmhJava UP-TO-DATE
+> Task :processJmhResources NO-SOURCE
+> Task :jmhClasses UP-TO-DATE
+
+> Task :jmh
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/C:/Users/maxal/Downloads/hse-concurrent-programming-hw3-main/hse-concurrent-programming-hw3-main/.gradle/local-toolchain/gradle-home/caches/modules-2/files-2.1/org.openjdk.jmh/jmh-core/1.37/896f27e49105b35ea1964319c83d12082e7a79ef/jmh-core-1.37.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# JMH version: 1.37
+# VM version: JDK 25.0.5.1, OpenJDK 64-Bit Server VM, 25.0.5.1+2-LTS
+# VM invoker: C:\Users\maxal\Downloads\hse-concurrent-programming-hw3-main\hse-concurrent-programming-hw3-main\.gradle\local-toolchain\jdk-25.0.5.1+2\bin\java.exe
+# VM options: -Dfile.encoding=UTF-8 -Duser.country=RU -Duser.language=ru -Duser.variant
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 5 iterations, 2 s each
+# Measurement: 7 iterations, 2 s each
+# Timeout: 10 min per iteration
+# Threads: 4 threads, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: edu.hse.concurrency.metrics.CounterBenchmark.atomicLong
+
+# Run progress: 0,00% complete, ETA 00:01:12
+# Fork: 1 of 1
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/C:/Users/maxal/Downloads/hse-concurrent-programming-hw3-main/hse-concurrent-programming-hw3-main/.gradle/local-toolchain/gradle-home/caches/modules-2/files-2.1/org.openjdk.jmh/jmh-core/1.37/896f27e49105b35ea1964319c83d12082e7a79ef/jmh-core-1.37.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 94887914,868 ops/s
+# Warmup Iteration   2: 95901941,088 ops/s
+# Warmup Iteration   3: 95143660,339 ops/s
+# Warmup Iteration   4: 98134158,663 ops/s
+# Warmup Iteration   5: 96381565,166 ops/s
+Iteration   1: 97188869,828 ops/s
+Iteration   2: 96558023,553 ops/s
+Iteration   3: 98722225,171 ops/s
+Iteration   4: 97568972,324 ops/s
+Iteration   5: 97304015,035 ops/s
+Iteration   6: 98498168,892 ops/s
+Iteration   7: 97693808,693 ops/s
+
+
+Result "edu.hse.concurrency.metrics.CounterBenchmark.atomicLong":
+  97647726,214 ±(99.9%) 1695974,859 ops/s [Average]
+  (min, avg, max) = (96558023,553, 97647726,214, 98722225,171), stdev = 753023,348
+  CI (99.9%): [95951751,354, 99343701,073] (assumes normal distribution)
+
+
+# JMH version: 1.37
+# VM version: JDK 25.0.5.1, OpenJDK 64-Bit Server VM, 25.0.5.1+2-LTS
+# VM invoker: C:\Users\maxal\Downloads\hse-concurrent-programming-hw3-main\hse-concurrent-programming-hw3-main\.gradle\local-toolchain\jdk-25.0.5.1+2\bin\java.exe
+# VM options: -Dfile.encoding=UTF-8 -Duser.country=RU -Duser.language=ru -Duser.variant
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 5 iterations, 2 s each
+# Measurement: 7 iterations, 2 s each
+# Timeout: 10 min per iteration
+# Threads: 4 threads, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: edu.hse.concurrency.metrics.CounterBenchmark.monitor
+
+# Run progress: 33,33% complete, ETA 00:00:48
+# Fork: 1 of 1
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/C:/Users/maxal/Downloads/hse-concurrent-programming-hw3-main/hse-concurrent-programming-hw3-main/.gradle/local-toolchain/gradle-home/caches/modules-2/files-2.1/org.openjdk.jmh/jmh-core/1.37/896f27e49105b35ea1964319c83d12082e7a79ef/jmh-core-1.37.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 35608842,569 ops/s
+# Warmup Iteration   2: 42073075,575 ops/s
+# Warmup Iteration   3: 37038015,511 ops/s
+# Warmup Iteration   4: 36921422,150 ops/s
+# Warmup Iteration   5: 36948222,072 ops/s
+Iteration   1: 36875644,641 ops/s
+Iteration   2: 36848618,364 ops/s
+Iteration   3: 36811208,753 ops/s
+Iteration   4: 36792139,873 ops/s
+Iteration   5: 36234048,109 ops/s
+Iteration   6: 36363969,752 ops/s
+Iteration   7: 37012665,100 ops/s
+
+
+Result "edu.hse.concurrency.metrics.CounterBenchmark.monitor":
+  36705470,656 ±(99.9%) 651052,246 ops/s [Average]
+  (min, avg, max) = (36234048,109, 36705470,656, 37012665,100), stdev = 289071,232
+  CI (99.9%): [36054418,410, 37356522,902] (assumes normal distribution)
+
+
+# JMH version: 1.37
+# VM version: JDK 25.0.5.1, OpenJDK 64-Bit Server VM, 25.0.5.1+2-LTS
+# VM invoker: C:\Users\maxal\Downloads\hse-concurrent-programming-hw3-main\hse-concurrent-programming-hw3-main\.gradle\local-toolchain\jdk-25.0.5.1+2\bin\java.exe
+# VM options: -Dfile.encoding=UTF-8 -Duser.country=RU -Duser.language=ru -Duser.variant
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 5 iterations, 2 s each
+# Measurement: 7 iterations, 2 s each
+# Timeout: 10 min per iteration
+# Threads: 4 threads, will synchronize iterations
+# Benchmark mode: Throughput, ops/time
+# Benchmark: edu.hse.concurrency.metrics.CounterBenchmark.registryCounter
+
+# Run progress: 66,67% complete, ETA 00:00:24
+# Fork: 1 of 1
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/C:/Users/maxal/Downloads/hse-concurrent-programming-hw3-main/hse-concurrent-programming-hw3-main/.gradle/local-toolchain/gradle-home/caches/modules-2/files-2.1/org.openjdk.jmh/jmh-core/1.37/896f27e49105b35ea1964319c83d12082e7a79ef/jmh-core-1.37.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: 505511701,963 ops/s
+# Warmup Iteration   2: 508129057,645 ops/s
+# Warmup Iteration   3: 509710408,051 ops/s
+# Warmup Iteration   4: 513031282,784 ops/s
+# Warmup Iteration   5: 513931878,945 ops/s
+Iteration   1: 513038173,264 ops/s
+Iteration   2: 511060901,458 ops/s
+Iteration   3: 505603409,652 ops/s
+Iteration   4: 500462397,572 ops/s
+Iteration   5: 507066063,964 ops/s
+Iteration   6: 510366672,097 ops/s
+Iteration   7: 509007220,901 ops/s
+
+
+Result "edu.hse.concurrency.metrics.CounterBenchmark.registryCounter":
+  508086405,558 ±(99.9%) 9410358,278 ops/s [Average]
+  (min, avg, max) = (500462397,572, 508086405,558, 513038173,264), stdev = 4178257,393
+  CI (99.9%): [498676047,280, 517496763,837] (assumes normal distribution)
+
+
+# Run complete. Total time: 00:01:12
+
+REMEMBER: The numbers below are just data. To gain reusable insights, you need to follow up on
+why the numbers are the way they are. Use profilers (see -prof, -lprof), design factorial
+experiments, perform baseline and negative tests that provide experimental control, make sure
+the benchmarking environment is safe on JVM/OS/HW level, ask for reviews from the domain experts.
+Do not assume the numbers tell you what you want them to tell.
+
+NOTE: Current JVM experimentally supports Compiler Blackholes, and they are in use. Please exercise
+extra caution when trusting the results, look into the generated code to check the benchmark still
+works, and factor in a small probability of new VM bugs. Additionally, while comparisons between
+different JVMs are already problematic, the performance difference caused by different Blackhole
+modes can be very significant. Please make sure you use the consistent Blackhole mode for comparisons.
+
+Benchmark                          Mode  Cnt          Score         Error  Units
+CounterBenchmark.atomicLong       thrpt    7   97647726,214 ± 1695974,859  ops/s
+CounterBenchmark.monitor          thrpt    7   36705470,656 ±  651052,246  ops/s
+CounterBenchmark.registryCounter  thrpt    7  508086405,558 ± 9410358,278  ops/s
+
+BUILD SUCCESSFUL in 1m 13s
+3 actionable tasks: 1 executed, 2 up-to-date
+Consider enabling configuration cache to speed up this build: https://docs.gradle.org/9.7.1/userguide/configuration_cache_enabling.html

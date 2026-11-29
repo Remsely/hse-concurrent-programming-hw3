@@ -1,0 +1,8 @@
+dontinline,*.*_all_jmhStub
+dontinline,*.*_avgt_jmhStub
+dontinline,*.*_sample_jmhStub
+dontinline,*.*_ss_jmhStub
+dontinline,*.*_thrpt_jmhStub
+inline,edu/hse/concurrency/metrics/CounterBenchmark.atomicLong
+inline,edu/hse/concurrency/metrics/CounterBenchmark.monitor
+inline,edu/hse/concurrency/metrics/CounterBenchmark.registryCounter
